@@ -30,12 +30,14 @@ from typing import Any, Dict, Optional
 
 from unblock_requests import CloudflareSession
 
+from pyportaldalingua.version import __version__
+
 BASE_URL = "http://www.portaldalinguaportuguesa.org/"
 INDEX = "http://www.portaldalinguaportuguesa.org/index.php"
 ENV_PREFIX = "PYPORTALDALINGUA"
 
 _USER_AGENT = (
-    "pyportaldalingua/0.0.1 (LeMetadatarr language client; "
+    f"pyportaldalingua/{__version__} (LeMetadatarr language client; "
     "https://github.com/LeMetadatarr/pyportaldalingua)"
 )
 
