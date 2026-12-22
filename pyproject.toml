@@ -9,7 +9,7 @@ description = "Typed Python client for the Portal da Língua Portuguesa — the 
 readme = "README.md"
 license = { text = "Apache-2.0" }
 authors = [{ name = "JarbasAi", email = "jarbasai@mailfence.com" }]
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = ["requests>=2.28", "unblock_requests"]
 keywords = ["portuguese", "ipa", "afi", "pronunciation", "phonemics", "tts", "acordo-ortografico", "nlp", "scraper", "metadata"]
 classifiers = [
