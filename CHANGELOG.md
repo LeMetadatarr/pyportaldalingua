@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.3a2](https://github.com/LeMetadatarr/pyportaldalingua/tree/0.0.3a2) (2026-12-23)
+
+[Full Changelog](https://github.com/LeMetadatarr/pyportaldalingua/compare/0.0.3a1...0.0.3a2)
+
+**Merged pull requests:**
+
+- test: deselect the live tests in a plain pytest run [\#12](https://github.com/LeMetadatarr/pyportaldalingua/pull/12) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.3a1](https://github.com/LeMetadatarr/pyportaldalingua/tree/0.0.3a1) (2026-12-22)
 
 [Full Changelog](https://github.com/LeMetadatarr/pyportaldalingua/compare/0.0.2a1...0.0.3a1)
