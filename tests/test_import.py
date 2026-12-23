@@ -13,6 +13,8 @@ def test_public_api():
 
 
 def test_version():
+    from importlib.metadata import version
+
     import pyportaldalingua
 
-    assert pyportaldalingua.__version__ == "0.0.1a1"
+    assert pyportaldalingua.__version__ == version("pyportaldalingua")
